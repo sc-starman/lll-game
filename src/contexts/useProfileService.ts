@@ -14,6 +14,8 @@ export function useProfileService() {
     jackpots: 0,
     is_x_verified: false,
     is_telegram_verified: false,
+    is_wallet_connected: false,
+    wallet_address: "",
     losses: 0,
     wins: 0
   });
@@ -64,6 +66,8 @@ export function useProfileService() {
           jackpots: profile.jackpots,
           is_x_verified: profile.is_x_verified,
           is_telegram_verified: profile.is_telegram_verified,
+          is_wallet_connected: profile.wallet_address === null ? false : true,
+          wallet_address: profile.wallet_address ?? "",
           losses: profile.losses,
           wins: profile.wins,
           referral_count: profile.referral_count || 0,

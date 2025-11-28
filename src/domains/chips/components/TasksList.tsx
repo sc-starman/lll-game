@@ -7,6 +7,7 @@ import { Gift, Users, Twitter, Send, Copy, Link2, Brain } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { openLink, openTelegramLink } from "@telegram-apps/sdk-react";
+import TonWalletTask from "./TonWalletTask";
 
 export default function TasksList() {
   const { profile, canClaimDaily, loading, claimDailyBonus, getReferralLink, refreshProfile } = useProfile();
@@ -135,6 +136,8 @@ export default function TasksList() {
         <div className="flex items-center justify-between px-1 mb-2">
           <h2 className="text-xs font-semibold tracking-wider text-white/70">QUESTS</h2>
         </div>
+
+        <TonWalletTask />
 
         {/* Invite friends */}
         <div
