@@ -21,11 +21,6 @@ type Slide = {
   icon?: React.ComponentType<React.SVGProps<SVGSVGElement>>; // hero icon
 };
 
-export default function OnboardingPopup({
-  storageKey,
-  onOpenClose: onClose,
-}: OnboardingPopupProps) {
-  // Slide content provided
   const slides: Slide[] = [
     {
       title: "Welcome to LLL – Lossless League",
@@ -73,6 +68,12 @@ export default function OnboardingPopup({
       icon: Brain,
     },
   ];
+
+export default function OnboardingPopup({
+  storageKey,
+  onOpenClose: onClose,
+}: OnboardingPopupProps) {
+  // Slide content provided
 
   const DURATION_MS = 4500; // per-slide timer
 
@@ -158,7 +159,7 @@ export default function OnboardingPopup({
   const current = slides[index];
 
   // optional footer tagline
-  const tagline = "Train your luck. Participate in the upcoming LLL airdrop.";
+  const tagline = "Participate in the upcoming LLL airdrop.";
 
   return (
     <div
@@ -194,9 +195,8 @@ export default function OnboardingPopup({
           ))}
         </div>
       </div>
-
       {/* content */}
-      <div className="relative h-full flex flex-col items-center justify-center px-6 text-center select-none">
+      <div className="relative h-full flex flex-col items-center justify-start px-4 pt-[100px] text-center select-none">
         {current.icon ? (
           <current.icon className="mb-4 h-20 w-20 text-white drop-shadow-[0_4px_16px_rgba(0,0,0,0.25)]" />
         ) : null}
@@ -219,19 +219,20 @@ export default function OnboardingPopup({
           </span>
         )}
         {current.bullets && (
-          <div className="mt-4 space-y-2 text-white/90 text-sm">
+          <ul className="mt-4 space-y-2 text-white/90 text-sm text-left list-disc">
             {current.bullets.map((b, i) => (
-              <div key={i} className="flex items-center gap-2">
-                <span className="inline-block h-2 w-2 rounded-full bg-white/80" />
+              <li key={i} className="flex items-center gap-2">
+                {/* <span className="inline-block h-2 w-2 rounded-full bg-white/80" /> */}
                 <span>{b}</span>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         )}
+
 
         {/* CTA */}
         <div className="absolute left-0 right-0 bottom-[max(20px,calc(env(safe-area-inset-bottom)+12px))] px-5">
-          <div className="mb-2 text-[11px] text-white/80">{tagline}</div>
+                            <div className="mt-2 mb-2 text-[11px] text-white/80">{tagline}</div>
           <button
             data-cta="true"
             onPointerUp={(e) => e.stopPropagation()}
