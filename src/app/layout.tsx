@@ -1,27 +1,21 @@
-import type { PropsWithChildren } from 'react';
 import type { Metadata } from 'next';
-import { getLocale } from 'next-intl/server';
-
-import { Root } from '@/components/Root/Root';
-import { I18nProvider } from '@/core/i18n/provider';
-import { GoogleAnalytics } from '@next/third-parties/google'
-
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'LLL - Lossless Lottery',
-  description: 'Your application description goes here',
+  title: 'Lucky10 - Lottery App',
+  description: 'A decentralized lottery application',
 };
 
-export default async function RootLayout({ children }: PropsWithChildren) {
-  const locale = await getLocale();
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <html lang={locale} suppressHydrationWarning>
-      <body>
-        <I18nProvider>
-          <Root>{children}</Root>
-        </I18nProvider>
+    <html lang="en">
+      <body className="min-h-screen bg-gradient-to-b from-[#0b1021] via-[#080c18] to-[#05070f] text-slate-50">
+        {children}
       </body>
-      <GoogleAnalytics gaId="G-VW5CRP219Z" />
     </html>
   );
 }
