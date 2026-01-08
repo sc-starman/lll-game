@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "التطبيق يدعم i18n",
+    "footer": "يمكنك اختيار لغة مختلفة من القائمة المنسدلة."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "rounds": "الجولات",
+    "deposit": "الإيداع",
+    "funds": "الأموال",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "subtitle": "تفاصيل حسابك وإحصائياتك",
+    "failedToLoad": "فشل تحميل بيانات الملف الشخصي",
+    "yourAccount": "حسابك",
+    "telegramId": "معرف تيليجرام",
+    "walletAddress": "عنوان المحفظة",
+    "notConnected": "غير متصل",
+    "walletCopied": "تم نسخ عنوان المحفظة!",
+    "fundWallet": "تمويل المحفظة",
+    "statistics": "إحصائياتك",
+    "statisticsSubtitle": "تاريخ المشاركة والنتائج",
+    "roundsParticipated": "الجولات المشاركة",
+    "totalTickets": "إجمالي التذاكر",
+    "wins": "الفوز",
+    "losses": "الخسائر",
+    "referralProgram": "برنامج الإحالة",
+    "referralsCount": "الإحالات",
+    "yourReferralCode": "رمز الإحالة الخاص بك",
+    "referralCopied": "تم نسخ رمز الإحالة!",
+    "shareReferralCode": "مشاركة رمز الإحالة",
+    "referralDescription": "قم بدعوة أصدقائك للانضمام إلى Lucky10 باستخدام رمز الإحالة الخاص بك. تتبع إحالاتك واربح مكافآت في العروض الترويجية المستقبلية.",
+    "settings": "الإعدادات",
+    "notifications": "الإشعارات",
+    "uiOnlyToggle": "تبديل واجهة المستخدم فقط",
+    "language": "اللغة",
+    "selectLanguage": "اختر اللغة",
+    "languageNote": "الإنجليزية افتراضية؛ تشمل الفارسية والتركية والأفغانية.",
+    "about": "حول",
+    "aboutDescription": "Lucky10 هي لعبة يانصيب مشفرة قابلة للتحقق على شبكة TON. يركز هذا التطبيق المصغر على واجهة مستخدم نظيفة؛ سيأتي تكامل العقد الذكي لاحقًا.",
+    "support": "الدعم",
+    "inviteFriends": "دعوة الأصدقاء"
+  }
+}

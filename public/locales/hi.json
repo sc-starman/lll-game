@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "एप्लिकेशन i18n का समर्थन करता है",
+    "footer": "आप ड्रॉपडाउन मेनू से एक अलग भाषा चुन सकते हैं।"
+  },
+  "nav": {
+    "home": "होम",
+    "rounds": "राउंड्स",
+    "deposit": "जमा",
+    "funds": "फंड्स",
+    "profile": "प्रोफाइल",
+    "settings": "सेटिंग्स"
+  },
+  "profile": {
+    "title": "प्रोफाइल",
+    "subtitle": "आपके खाते का विवरण और आंकड़े",
+    "failedToLoad": "प्रोफाइल डेटा लोड करने में विफल",
+    "yourAccount": "आपका खाता",
+    "telegramId": "टेलीग्राम आईडी",
+    "walletAddress": "वॉलेट एड्रेस",
+    "notConnected": "कनेक्टेड नहीं है",
+    "walletCopied": "वॉलेट एड्रेस कॉपी किया गया!",
+    "fundWallet": "वॉलेट फंड करें",
+    "statistics": "आपके आंकड़े",
+    "statisticsSubtitle": "भागीदारी इतिहास और परिणाम",
+    "roundsParticipated": "भाग लिए गए राउंड्स",
+    "totalTickets": "कुल टिकट",
+    "wins": "जीत",
+    "losses": "हार",
+    "referralProgram": "रेफरल प्रोग्राम",
+    "referralsCount": "रेफरल्स",
+    "yourReferralCode": "आपका रेफरल कोड",
+    "referralCopied": "रेफरल कोड कॉपी किया गया!",
+    "shareReferralCode": "रेफरल कोड शेयर करें",
+    "referralDescription": "अपने रेफरल कोड के साथ दोस्तों को Lucky10 में शामिल होने के लिए आमंत्रित करें। अपने रेफरल्स को ट्रैक करें और भविष्य के प्रमोशन में पुरस्कार प्राप्त करें।",
+    "settings": "सेटिंग्स",
+    "notifications": "नोटिफिकेशन",
+    "uiOnlyToggle": "केवल यूआई टॉगल",
+    "language": "भाषा",
+    "selectLanguage": "भाषा चुनें",
+    "languageNote": "डिफॉल्ट अंग्रेजी; फारसी, तुर्की, अफगानी शामिल हैं।",
+    "about": "के बारे में",
+    "aboutDescription": "Lucky10 TON पर एक सत्यापन योग्य क्रिप्टो लॉटरी है। यह मिनी ऐप साफ यूआई पर केंद्रित है; स्मार्ट कॉन्ट्रैक्ट इंटीग्रेशन बाद में आएगा।",
+    "support": "सपोर्ट",
+    "inviteFriends": "दोस्तों को आमंत्रित करें"
+  }
+}

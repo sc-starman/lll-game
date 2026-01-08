@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "Aplikasi mendukung i18n",
+    "footer": "Anda dapat memilih bahasa lain dari menu dropdown."
+  },
+  "nav": {
+    "home": "Beranda",
+    "rounds": "Putaran",
+    "deposit": "Deposit",
+    "funds": "Dana",
+    "profile": "Profil",
+    "settings": "Pengaturan"
+  },
+  "profile": {
+    "title": "Profil",
+    "subtitle": "Detail akun dan statistik Anda",
+    "failedToLoad": "Gagal memuat data profil",
+    "yourAccount": "Akun Anda",
+    "telegramId": "ID Telegram",
+    "walletAddress": "Alamat Dompet",
+    "notConnected": "Tidak terhubung",
+    "walletCopied": "Alamat dompet disalin!",
+    "fundWallet": "Isi Dana Dompet",
+    "statistics": "Statistik Anda",
+    "statisticsSubtitle": "Riwayat partisipasi dan hasil",
+    "roundsParticipated": "Putaran Diikuti",
+    "totalTickets": "Total Tiket",
+    "wins": "Kemenangan",
+    "losses": "Kekalahan",
+    "referralProgram": "Program Referral",
+    "referralsCount": "referral",
+    "yourReferralCode": "Kode Referral Anda",
+    "referralCopied": "Kode referral disalin!",
+    "shareReferralCode": "Bagikan Kode Referral",
+    "referralDescription": "Undang teman untuk bergabung dengan Lucky10 menggunakan kode referral Anda. Lacak referral Anda dan dapatkan hadiah dalam promosi mendatang.",
+    "settings": "Pengaturan",
+    "notifications": "Notifikasi",
+    "uiOnlyToggle": "Toggle hanya UI",
+    "language": "Bahasa",
+    "selectLanguage": "Pilih bahasa",
+    "languageNote": "Default Inggris; termasuk Persia, Turki, Afganistan.",
+    "about": "Tentang",
+    "aboutDescription": "Lucky10 adalah lotere kripto yang dapat diverifikasi di TON. Aplikasi mini ini berfokus pada UI yang bersih; integrasi kontrak pintar akan datang kemudian.",
+    "support": "Dukungan",
+    "inviteFriends": "Undang Teman"
+  }
+}

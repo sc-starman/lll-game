@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "La aplicación admite i18n",
+    "footer": "Puede seleccionar un idioma diferente del menú desplegable."
+  },
+  "nav": {
+    "home": "Inicio",
+    "rounds": "Rondas",
+    "deposit": "Depósito",
+    "funds": "Fondos",
+    "profile": "Perfil",
+    "settings": "Configuración"
+  },
+  "profile": {
+    "title": "Perfil",
+    "subtitle": "Detalles de su cuenta y estadísticas",
+    "failedToLoad": "Error al cargar los datos del perfil",
+    "yourAccount": "Su Cuenta",
+    "telegramId": "ID de Telegram",
+    "walletAddress": "Dirección de Billetera",
+    "notConnected": "No conectado",
+    "walletCopied": "¡Dirección de billetera copiada!",
+    "fundWallet": "Fondear Billetera",
+    "statistics": "Sus Estadísticas",
+    "statisticsSubtitle": "Historial de participación y resultados",
+    "roundsParticipated": "Rondas Participadas",
+    "totalTickets": "Total de Boletos",
+    "wins": "Victorias",
+    "losses": "Derrotas",
+    "referralProgram": "Programa de Referidos",
+    "referralsCount": "referidos",
+    "yourReferralCode": "Su Código de Referido",
+    "referralCopied": "¡Código de referido copiado!",
+    "shareReferralCode": "Compartir Código de Referido",
+    "referralDescription": "Invite a sus amigos a unirse a Lucky10 con su código de referido. Haga seguimiento de sus referidos y gane recompensas en futuras promociones.",
+    "settings": "Configuración",
+    "notifications": "Notificaciones",
+    "uiOnlyToggle": "Solo cambio de interfaz",
+    "language": "Idioma",
+    "selectLanguage": "Seleccionar idioma",
+    "languageNote": "Inglés por defecto; incluye persa, turco, afgano.",
+    "about": "Acerca de",
+    "aboutDescription": "Lucky10 es una lotería de criptomonedas verificable en TON. Esta mini aplicación se centra en una interfaz de usuario limpia; la integración de contratos inteligentes vendrá más adelante.",
+    "support": "Soporte",
+    "inviteFriends": "Invitar Amigos"
+  }
+}

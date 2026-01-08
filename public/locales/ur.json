@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "ایپلیکیشن i18n کی سپورٹ کرتی ہے",
+    "footer": "آپ ڈراپ ڈاؤن مینو سے مختلف زبان منتخب کر سکتے ہیں۔"
+  },
+  "nav": {
+    "home": "ہوم",
+    "rounds": "راؤنڈز",
+    "deposit": "ڈپازٹ",
+    "funds": "فنڈز",
+    "profile": "پروفائل",
+    "settings": "ترتیبات"
+  },
+  "profile": {
+    "title": "پروفائل",
+    "subtitle": "آپ کے اکاؤنٹ کی تفصیلات اور اعدادوشمار",
+    "failedToLoad": "پروفائل ڈیٹا لوڈ کرنے میں ناکام",
+    "yourAccount": "آپ کا اکاؤنٹ",
+    "telegramId": "ٹیلیگرام آئی ڈی",
+    "walletAddress": "والیٹ ایڈریس",
+    "notConnected": "منسلک نہیں",
+    "walletCopied": "والیٹ ایڈریس کاپی ہو گیا!",
+    "fundWallet": "والیٹ فنڈ کریں",
+    "statistics": "آپ کے اعدادوشمار",
+    "statisticsSubtitle": "شرکت کی تاریخ اور نتائج",
+    "roundsParticipated": "شرکت کیے گئے راؤنڈز",
+    "totalTickets": "کل ٹکٹس",
+    "wins": "جیت",
+    "losses": "ہار",
+    "referralProgram": "ریفرل پروگرام",
+    "referralsCount": "ریفرلز",
+    "yourReferralCode": "آپ کا ریفرل کوڈ",
+    "referralCopied": "ریفرل کوڈ کاپی ہو گیا!",
+    "shareReferralCode": "ریفرل کوڈ شیئر کریں",
+    "referralDescription": "اپنے ریفرل کوڈ کے ساتھ دوستوں کو Lucky10 میں شامل ہونے کی دعوت دیں۔ اپنے ریفرلز کو ٹریک کریں اور مستقبل کے پروموشنز میں انعامات حاصل کریں۔",
+    "settings": "ترتیبات",
+    "notifications": "نوٹیفیکیشنز",
+    "uiOnlyToggle": "صرف یو آئی ٹوگل",
+    "language": "زبان",
+    "selectLanguage": "زبان منتخب کریں",
+    "languageNote": "ڈیفالٹ انگریزی؛ فارسی، ترکی، افغانی شامل ہیں۔",
+    "about": "کے بارے میں",
+    "aboutDescription": "Lucky10 TON پر ایک قابل تصدیق کرپٹو لاٹری ہے۔ یہ منی ایپ صاف یو آئی پر توجہ مرکوز کرتی ہے؛ سمارٹ کنٹریکٹ انٹیگریشن بعد میں آئے گی۔",
+    "support": "سپورٹ",
+    "inviteFriends": "دوستوں کو مدعو کریں"
+  }
+}

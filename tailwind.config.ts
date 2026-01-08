@@ -94,6 +94,7 @@ export default {
 			fontFamily: {
 				'orbitron': ['Orbitron', 'monospace'],
 				'mono': ['Orbitron', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+				'display': ['Inter', 'sans-serif'],
 			},
 			boxShadow: {
 				'glow-cyan': 'var(--glow-cyan)',

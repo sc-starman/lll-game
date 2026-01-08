@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "برنامه از i18n پشتیبانی می‌کند",
+    "footer": "می‌توانید زبان دیگری را از منوی کشویی انتخاب کنید."
+  },
+  "nav": {
+    "home": "خانه",
+    "rounds": "دوره‌ها",
+    "deposit": "واریز",
+    "funds": "وجوه",
+    "profile": "پروفایل",
+    "settings": "تنظیمات"
+  },
+  "profile": {
+    "title": "پروفایل",
+    "subtitle": "جزئیات حساب و آمار شما",
+    "failedToLoad": "بارگذاری اطلاعات پروفایل ناموفق بود",
+    "yourAccount": "حساب شما",
+    "telegramId": "شناسه تلگرام",
+    "walletAddress": "آدرس کیف پول",
+    "notConnected": "متصل نیست",
+    "walletCopied": "آدرس کیف پول کپی شد!",
+    "fundWallet": "شارژ کیف پول",
+    "statistics": "آمار شما",
+    "statisticsSubtitle": "تاریخچه مشارکت و نتایج",
+    "roundsParticipated": "دوره‌های شرکت کرده",
+    "totalTickets": "کل بلیط‌ها",
+    "wins": "برد‌ها",
+    "losses": "باخت‌ها",
+    "referralProgram": "برنامه معرفی",
+    "referralsCount": "معرفی‌ها",
+    "yourReferralCode": "کد معرفی شما",
+    "referralCopied": "کد معرفی کپی شد!",
+    "shareReferralCode": "اشتراک‌گذاری کد معرفی",
+    "referralDescription": "دوستان خود را با کد معرفی به Lucky10 دعوت کنید. معرفی‌های خود را پیگیری کنید و در تبلیغات آینده جایزه بگیرید.",
+    "settings": "تنظیمات",
+    "notifications": "اعلان‌ها",
+    "uiOnlyToggle": "تغییر فقط رابط کاربری",
+    "language": "زبان",
+    "selectLanguage": "انتخاب زبان",
+    "languageNote": "پیش‌فرض انگلیسی؛ فارسی، ترکی، افغانی شامل می‌شود.",
+    "about": "درباره",
+    "aboutDescription": "Lucky10 یک لاتاری رمزارز قابل تأیید در TON است. این برنامه کوچک بر روی رابط کاربری تمیز تمرکز دارد؛ ادغام قرارداد هوشمند بعداً خواهد آمد.",
+    "support": "پشتیبانی",
+    "inviteFriends": "دوستان را دعوت کنید"
+  }
+}

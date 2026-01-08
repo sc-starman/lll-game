@@ -1,27 +1,41 @@
 "use client";
 
-import { AppShell } from "@/components/layout/AppShell";
-import { Metadata } from "next";
+import { AppShell } from "@/components/layout/AppShellNew";
 import { NextIntlClientProvider } from "next-intl";
-
-// Load translation messages
-const messages = {
-  nav: {
-    home: "Home",
-    rounds: "Rounds",
-    funds: "Funds",
-    profile: "Profile"
-  }
-};
+import { useEffect, useState } from "react";
+import { LanguageProvider, loadMessages } from "@/contexts/LanguageContext";
 
 export default function TabsLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const [messages, setMessages] = useState<Record<string, any>>({});
+  const [currentLocale, setCurrentLocale] = useState('en');
+  const [loading, setLoading] = useState(true);
+  
+  useEffect(() => {
+    async function loadLocaleMessages() {
+      // Check if there's a saved locale preference
+      const savedLocale = localStorage.getItem('preferred-locale') || 'en';
+      const loadedMessages = await loadMessages(savedLocale);
+      setMessages(loadedMessages);
+      setCurrentLocale(savedLocale);
+      setLoading(false);
+    }
+    
+    loadLocaleMessages();
+  }, []);
+  
+  if (loading) {
+    return <div className="flex items-center justify-center h-screen">Loading...</div>;
+  }
+  
   return (
-    <NextIntlClientProvider locale="en" messages={messages}>
-      <AppShell>{children}</AppShell>
-    </NextIntlClientProvider>
+    <LanguageProvider>
+      <NextIntlClientProvider locale={currentLocale} messages={messages} timeZone="UTC">
+        <AppShell>{children}</AppShell>
+      </NextIntlClientProvider>
+    </LanguageProvider>
   );
 }

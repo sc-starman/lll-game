@@ -1,0 +1,47 @@
+{
+  "i18n": {
+    "header": "Uygulama i18n destekliyor",
+    "footer": "Açılır menüden farklı bir dil seçebilirsiniz."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "rounds": "Turlar",
+    "deposit": "Para Yatırma",
+    "funds": "Fonlar",
+    "profile": "Profil",
+    "settings": "Ayarlar"
+  },
+  "profile": {
+    "title": "Profil",
+    "subtitle": "Hesap detaylarınız ve istatistikleriniz",
+    "failedToLoad": "Profil verileri yüklenemedi",
+    "yourAccount": "Hesabınız",
+    "telegramId": "Telegram Kimliği",
+    "walletAddress": "Cüzdan Adresi",
+    "notConnected": "Bağlı değil",
+    "walletCopied": "Cüzdan adresi kopyalandı!",
+    "fundWallet": "Cüzdana Para Yatır",
+    "statistics": "İstatistikleriniz",
+    "statisticsSubtitle": "Katılım geçmişi ve sonuçlar",
+    "roundsParticipated": "Katıldığınız Turlar",
+    "totalTickets": "Toplam Biletler",
+    "wins": "Kazanımlar",
+    "losses": "Kayıplar",
+    "referralProgram": "Referans Programı",
+    "referralsCount": "referanslar",
+    "yourReferralCode": "Referans Kodunuz",
+    "referralCopied": "Referans kodu kopyalandı!",
+    "shareReferralCode": "Referans Kodunu Paylaş",
+    "referralDescription": "Referans kodunuzla arkadaşlarınızı Lucky10'a katılmaya davet edin. Referanslarınızı takip edin ve gelecekteki promosyonlarda ödüller kazanın.",
+    "settings": "Ayarlar",
+    "notifications": "Bildirimler",
+    "uiOnlyToggle": "Sadece UI değişimi",
+    "language": "Dil",
+    "selectLanguage": "Dil seçin",
+    "languageNote": "Varsayılan İngilizce; Farsça, Türkçe, Afgan dahildir.",
+    "about": "Hakkında",
+    "aboutDescription": "Lucky10, TON üzerinde doğrulanabilir bir kripto piyangosudur. Bu mini uygulama temiz bir kullanıcı arayüzüne odaklanır; akıllı sözleşme entegrasyonu daha sonra gelecektir.",
+    "support": "Destek",
+    "inviteFriends": "Arkadaşları Davet Et"
+  }
+}
